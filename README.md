@@ -1,8 +1,8 @@
 # تحميل تطبيقات كويك واش (نسخة تجربة)
 
 ## الروابط
-- **تطبيق العميل:** [اضغط هنا للتحميل](https://github.com/alharbi1x/quickwash-download/releases/latest/download/quickwash-customer.apk)
-- **تطبيق المندوب:** [اضغط هنا للتحميل](https://github.com/alharbi1x/quickwash-download/releases/latest/download/quickwash-driver.apk)
+- **تطبيق العميل:** [اضغط هنا للتحميل](https://github.com/alharbi1x/quickwash-download/raw/claude/project-thread-yy72fh/quickwash-customer.apk)
+- **تطبيق المندوب:** [اضغط هنا للتحميل](https://github.com/alharbi1x/quickwash-download/raw/claude/project-thread-yy72fh/quickwash-driver.apk)
 
 ## طريقة التثبيت (أندرويد)
 1. افتح الرابط من الجوال، وينزل ملف التطبيق مباشرة.
